@@ -2,8 +2,8 @@
 
 **Universidad Nacional Abierta y a Distancia (UNAD)**
 **Curso:** Lenguajes Interpretados (202037696)
-**Estudiante:** [Nombre completo]
-**Tutor:** [Nombre del tutor]
+**Estudiante:** Santiago Cedeño Rojas
+**Tutor:** Juan Manuel Aldana Porras
 
 ## Descripción
 Proyecto en Python para el monitoreo de un sistema solar. Integra un
@@ -22,22 +22,16 @@ frecuencia de red de inversores, con código normalizado según PEP 8.
 ## Requisitos
 Python 3. No requiere librerías externas.
 
-## Ejecución
-```bash
-git clone https://github.com/[usuario]/[repositorio].git
-cd [repositorio]
-python main.py
-```
 
 ## Optimización de CPU
 La versión original usaba recursión, con una llamada por cada una de las
 4000 lecturas. La versión optimizada recorre los datos en un solo ciclo.
 
-| Versión | Tiempo de CPU (s) |
+| Versión | Tiempo de CPU |
 |---|---|
-| Original | [valor de tu Colab] |
-| Optimizada | [valor de tu Colab] |
-| Mejora | [porcentaje] % |
+| Original | 1,36 ms |
+| Optimizada | 221 us |
+| Mejora | 82,3 % |
 
 ## Rango de operación
 La frecuencia segura está entre **59,5 Hz y 60,5 Hz**.
