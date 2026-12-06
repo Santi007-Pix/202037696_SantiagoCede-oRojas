@@ -36,6 +36,9 @@ La versión original usaba recursión, con una llamada por cada una de las
 ## Rango de operación
 La frecuencia segura está entre **59,5 Hz y 60,5 Hz**.
 
-## Estilo
-Nombres en `snake_case`, constantes en mayúsculas, sangría de 4 espacios
-y docstrings, según PEP 8.
+## Estilo del código (PEP 8)
+- Nombres en minúscula separados con guion bajo, por ejemplo `validar_frecuencia_red`.
+- Constantes en mayúscula, por ejemplo `FRECUENCIA_MINIMA_HZ`.
+- Sangría de 4 espacios.
+- Explicaciones (docstrings) en los archivos y funciones.
+- `optimizacion_original.py` se conserva sin normalizar como referencia.
